@@ -1,0 +1,136 @@
+body{
+   margin-top: 20px ;
+   margin-left: 160px;
+   background-color: rgb(206, 240, 232);
+}
+.main{
+    border: 3px solid black;
+    height: 1000px;
+    width: 1500px;
+   background-color: antiquewhite;
+}
+.top{
+    height: 100px;
+    width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 80px;
+    font-size: 40px;
+    /* border: 1px solid black; */
+    color: brown;
+}
+.bottom{
+     height: 100px;
+    width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 80px;
+    margin-bottom: 100px;
+    font-size: 40px;
+    color: brown;
+    /* border: 1px solid black; */
+}
+.left{
+    height: 800px;
+    width: 68px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-content: start;
+    /* border: 1px solid black; */
+    color: brown;
+    font-size: 30px;
+    /* margin-top: 100px; */
+}
+.right{
+    height: 800px;
+    width: 68px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 30px;
+    /* border: 1px solid burlywood; */
+    color: brown;
+    margin-top: -1000px;
+    margin-left: 1400px;
+}
+.middlemain{
+    width: 1250px;
+    height: 750px;
+    margin-left: 110px;
+    margin-top: -770px;
+    /* border: 2px solid rgb(199, 10, 10); */
+}
+.middle1{
+    height: 93px;
+    width: 1250px;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main11,.main22,.main33,.main44,.main55,.main66,.main77,.main88{
+    height: 93px;
+    width: 156px;
+    border: 1px solid black;
+}
+.middle2,.middle3,.middle4,.middle5,.middle6,.middle7,.middle8{
+    height: 93px;
+    width: 1250px;  
+    display: flex;
+    
+}
+.main111,.main222,.main333,.main444,.main555,.main666,.main777,.main888{
+    height: 93px;
+    width: 156px;
+    border: 1px solid black;
+}
+.a1,.a2,.a3,.a4,.a5,.a6,.a7,.a8,.b1,.b2,.b3,.b4,.b5,.b6,.b7,.b8,.d1,.d2,.d3,.d4,.d5,.d6,.d7,.d8,.e1,.e2,.e3,.e4,.e5,.e6,.e7,.e8,.f1,.f2,.f3,.f4,.f5,.f6,.f7,.f8,.g1,.g2,.g3,.g4,.g5,.g6,.g7,.g8{
+     height: 93px;
+    width: 156px;
+    border: 1px solid black;
+}
+.middle1 div:nth-child(even){
+    background-color: rgb(197, 71, 71);
+}
+.middle1 div:nth-child(odd){
+    background-color: rgb(226, 204, 204);
+}.middle2 div:nth-child(even){
+    background-color: rgb(226, 204, 204);
+}
+.middle2 div:nth-child(odd){ 
+    background-color: rgb(197, 71, 71);
+}.middle3 div:nth-child(even){
+    background-color: rgb(197, 71, 71);
+}
+.middle3 div:nth-child(odd){
+    background-color: rgb(226, 204, 204);
+}.middle4 div:nth-child(even){
+    background-color: rgb(226, 204, 204);
+}
+.middle4 div:nth-child(odd){
+     background-color: rgb(197, 71, 71);
+}
+.middle5 div:nth-child(even){
+    background-color: rgb(197, 71, 71);
+}
+.middle5 div:nth-child(odd){
+    background-color: rgb(226, 204, 204);
+}.middle6 div:nth-child(even){
+    background-color: rgb(226, 204, 204);
+}
+.middle6 div:nth-child(odd){
+    
+    background-color: rgb(197, 71, 71);
+}.middle7 div:nth-child(even){
+    background-color: rgb(197, 71, 71);
+}
+.middle7 div:nth-child(odd){
+    background-color: rgb(226, 204, 204);
+}
+.middle8 div:nth-child(even){
+    background-color: rgb(226, 204, 204);
+}
+.middle8 div:nth-child(odd){
+    
+    background-color: rgb(197, 71, 71);
+}
